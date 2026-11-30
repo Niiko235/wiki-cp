@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 620" width="1150" height="620" style="background-color: #ffffff;">
+  <defs>
+    
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+
+  <style>
+    .excalidraw-text {
+      font-family: 'Virgil', 'Comic Sans MS', 'Segoe Print', 'Bradley Hand', cursive, sans-serif;
+      font-weight: 600;
+    }
+    .sketch {
+      filter: url(#hand-drawn);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+
+  
+  <g class="sketch" stroke="#6e7681" stroke-width="3.5" fill="none">
+    
+    <path d="M 160 560 L 160 55" />
+    <path d="M 146 95 L 160 52 L 174 95" />
+    
+    
+    <path d="M 45 480 L 720 480" />
+    <path d="M 680 466 L 724 480 L 680 494" />
+  </g>
+
+  
+  <text x="122" y="80" class="excalidraw-text" font-size="28" fill="#4a4a4a">Y</text>
+  <text x="738" y="490" class="excalidraw-text" font-size="28" fill="#4a4a4a">X</text>
+  <text x="130" y="516" class="excalidraw-text" font-size="26" fill="#4a4a4a">0</text>
+
+  
+  <g class="sketch" stroke="#1e64b4" stroke-width="4.5" fill="none">
+    <path d="M 160 478 L 555 478" />
+    <path d="M 162 482 L 552 481" stroke-width="2.5" opacity="0.75" />
+    
+    <path d="M 515 463 L 560 480 L 515 497" />
+    <path d="M 523 472 L 542 480 L 522 488" stroke-width="2.5" />
+  </g>
+  <text x="515" y="542" class="excalidraw-text" font-size="32" fill="#1e64b4">A = [4, 0]</text>
+
+  
+  <g class="sketch" stroke="#2f8548" stroke-width="4.5" fill="none">
+    <path d="M 160 480 L 358 183" />
+    <path d="M 164 479 L 360 186" stroke-width="2.5" opacity="0.75" />
+    
+    <path d="M 322 208 L 360 180 L 351 226" />
+    <path d="M 334 205 L 352 192 L 347 215" stroke-width="2.5" />
+  </g>
+  <text x="368" y="165" class="excalidraw-text" font-size="32" fill="#2f8548">B = [2, 3]</text>
+
+  
+  <g class="sketch" stroke="#e06d1b" stroke-width="3.8" fill="none">
+    <path d="M 480 462 C 492 355, 448 255, 378 205" stroke-dasharray="14, 12" />
+    
+    <path d="M 393 238 L 375 202 L 414 212" />
+  </g>
+
+  
+  <g class="sketch" stroke="#1e1e1e" stroke-width="3.5" fill="none">
+    <circle cx="660" cy="240" r="22" />
+    <circle cx="661" cy="239" r="21" stroke-width="2" opacity="0.7" />
+    <circle cx="660" cy="240" r="4.5" fill="#1e1e1e" />
+  </g>
+
+  
+  <text x="698" y="232" class="excalidraw-text" font-size="32" fill="#1e1e1e">sale de la pantalla:</text>
+  <text x="698" y="274" class="excalidraw-text" font-size="32" fill="#1e1e1e">cruz(A, B) = 12 &gt; 0</text>
+</svg>

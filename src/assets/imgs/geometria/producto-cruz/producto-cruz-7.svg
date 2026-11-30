@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" width="1180" height="620" style="background-color: #ffffff;">
+  <defs>
+    
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    
+    <clipPath id="plot-area">
+      <rect x="65" y="65" width="590" height="495" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .excalidraw-text {
+      font-family: 'Virgil', 'Comic Sans MS', 'Segoe Print', 'Bradley Hand', cursive, sans-serif;
+      font-weight: 600;
+    }
+    .sketch {
+      filter: url(#hand-drawn);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+
+  
+  
+  
+  
+  
+  
+  
+
+  
+  <g clip-path="url(#plot-area)">
+    
+    <polygon points="65,65 655,65 655,308.75 65,456.25" fill="#2f8548" fill-opacity="0.10" />
+    
+    <polygon points="65,456.25 655,308.75 655,560 65,560" fill="#e05252" fill-opacity="0.09" />
+  </g>
+
+  
+  <text x="415" y="135" class="excalidraw-text" font-size="27" fill="#2f8548" opacity="0.9">izquierda (+)</text>
+  <text x="430" y="455" class="excalidraw-text" font-size="27" fill="#c94a4a" opacity="0.9">derecha (-)</text>
+
+  
+  <g class="sketch" stroke="#6e7681" stroke-width="3.2" fill="none">
+    
+    <path d="M 130 560 L 130 65" />
+    <path d="M 118 98 L 130 62 L 142 98" />
+    
+    
+    <path d="M 65 500 L 665 500" />
+    <path d="M 632 488 L 668 500 L 632 512" />
+  </g>
+  <text x="96" y="88" class="excalidraw-text" font-size="26" fill="#4a4a4a">Y</text>
+  <text x="680" y="509" class="excalidraw-text" font-size="26" fill="#4a4a4a">X</text>
+  <text x="102" y="532" class="excalidraw-text" font-size="24" fill="#4a4a4a">0</text>
+
+  
+  <g class="sketch" stroke="#57606a" stroke-width="3" fill="none">
+    <path d="M 70 455 L 650 310" stroke-dasharray="11, 11" />
+  </g>
+
+  
+  <g class="sketch" stroke="#1e64b4" stroke-width="4.5" fill="none">
+    <path d="M 210 420 L 522 342" />
+    <path d="M 213 422 L 519 345" stroke-width="2.3" opacity="0.7" />
+    
+    <path d="M 484 336 L 526 341 L 491 364" />
+  </g>
+  <text x="372" y="362" class="excalidraw-text" font-size="28" fill="#1e64b4">u</text>
+
+  
+  <g class="sketch" stroke="#2f8548" stroke-width="4.5" fill="none">
+    <path d="M 210 420 L 288 186" />
+    <path d="M 213 418 L 290 189" stroke-width="2.3" opacity="0.7" />
+    
+    <path d="M 264 218 L 289 183 L 292 227" />
+  </g>
+  <text x="225" y="295" class="excalidraw-text" font-size="28" fill="#2f8548">v</text>
+
+  
+  <g class="sketch">
+    
+    <circle cx="210" cy="420" r="6.5" fill="#1e1e1e" />
+    <text x="150" y="405" class="excalidraw-text" font-size="26" fill="#1e1e1e">A(1, 1)</text>
+
+    
+    <circle cx="530" cy="340" r="6.5" fill="#1e64b4" />
+    <text x="542" y="368" class="excalidraw-text" font-size="26" fill="#1e64b4">B(5, 2)</text>
+
+    
+    <circle cx="290" cy="180" r="6.5" fill="#2f8548" />
+    <text x="242" y="160" class="excalidraw-text" font-size="26" fill="#2f8548">P(2, 4)</text>
+  </g>
+
+  
+  <g transform="translate(735, 255)">
+    <text x="0" y="0" class="excalidraw-text" font-size="30" fill="#1e64b4">u = [4, 1]</text>
+    <text x="0" y="46" class="excalidraw-text" font-size="30" fill="#2f8548">v = [1, 3]</text>
+    <line x1="0" y1="68" x2="365" y2="68" stroke="#d0d7de" stroke-width="2.5" class="sketch" />
+    <text x="0" y="112" class="excalidraw-text" font-size="31" fill="#1e1e1e">cruz(u, v) = 11 &gt; 0</text>
+  </g>
+</svg>

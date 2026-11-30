@@ -3,7 +3,7 @@ autores: ["Hector Echeverry"]
 titulo: "Representacion de puntos y vectores en 2D"
 fechaEscrito: 2026-08-28
 fechaUltimaActualizacion: 2026-08-28
-complejidad: O(1) por operacion
+complejidad: \mathcal{O}(1)
 prerequisitos: []
 problemas: []
 materialExtra: []

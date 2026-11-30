@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 560" width="1150" height="560" style="background-color: #ffffff;">
+  <defs>
+    
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+
+  <style>
+    .excalidraw-text {
+      font-family: 'Virgil', 'Comic Sans MS', 'Segoe Print', 'Bradley Hand', cursive, sans-serif;
+      font-weight: 600;
+    }
+    .sketch {
+      filter: url(#hand-drawn);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+
+  
+  
+  
+  
+
+  
+  <g class="sketch" stroke="#6e7681" stroke-width="3.2" fill="none">
+    
+    <path d="M 110 380 L 110 110" />
+    <path d="M 98 142 L 110 108 L 122 142" />
+    
+    <path d="M 45 260 L 495 260" />
+    <path d="M 463 248 L 498 260 L 463 272" />
+  </g>
+  <text x="76" y="130" class="excalidraw-text" font-size="25" fill="#4a4a4a">Y</text>
+  <text x="510" y="269" class="excalidraw-text" font-size="25" fill="#4a4a4a">X</text>
+  <text x="82" y="294" class="excalidraw-text" font-size="23" fill="#4a4a4a">0</text>
+
+  
+  <g class="sketch" stroke="#2f8548" stroke-width="11" opacity="0.65" fill="none">
+    <path d="M 110 260 L 254 260" />
+    <path d="M 226 244 L 260 260 L 226 276" stroke-width="9" />
+  </g>
+  <text x="165" y="218" class="excalidraw-text" font-size="28" fill="#2f8548">B = [2, 0]</text>
+
+  
+  <g class="sketch" stroke="#1e64b4" stroke-width="4.2" fill="none">
+    <path d="M 110 260 L 406 260" />
+    <path d="M 374 247 L 410 260 L 374 273" />
+    <path d="M 380 253 L 396 260 L 380 267" stroke-width="2.4" />
+  </g>
+  <text x="305" y="320" class="excalidraw-text" font-size="28" fill="#1e64b4">A = [4, 0]</text>
+
+
+  
+  <line x1="565" y1="95" x2="565" y2="395" stroke="#d0d7de" stroke-width="2.5" stroke-dasharray="10, 10" class="sketch" />
+
+
+  
+  
+  
+  
+
+  
+  <g class="sketch" stroke="#6e7681" stroke-width="3.2" fill="none">
+    
+    <path d="M 815 380 L 815 110" />
+    <path d="M 803 142 L 815 108 L 827 142" />
+    
+    <path d="M 595 260 L 1105 260" />
+    <path d="M 1073 248 L 1108 260 L 1073 272" />
+  </g>
+  <text x="782" y="130" class="excalidraw-text" font-size="25" fill="#4a4a4a">Y</text>
+  <text x="1118" y="269" class="excalidraw-text" font-size="25" fill="#4a4a4a">X</text>
+  <text x="806" y="296" class="excalidraw-text" font-size="23" fill="#4a4a4a">0</text>
+
+  
+  <g class="sketch" stroke="#2f8548" stroke-width="11" opacity="0.65" fill="none">
+    <path d="M 815 260 L 641 260" />
+    <path d="M 669 244 L 635 260 L 669 276" stroke-width="9" />
+  </g>
+  <text x="615" y="218" class="excalidraw-text" font-size="28" fill="#2f8548">B = [-3, 0]</text>
+
+  
+  <g class="sketch" stroke="#1e64b4" stroke-width="4.2" fill="none">
+    <path d="M 815 260 L 1051 260" />
+    <path d="M 1019 247 L 1055 260 L 1019 273" />
+    <path d="M 1025 253 L 1041 260 L 1025 267" stroke-width="2.4" />
+  </g>
+  <text x="920" y="320" class="excalidraw-text" font-size="28" fill="#1e64b4">A = [4, 0]</text>
+
+
+  
+  
+  
+  <text x="575" y="485" text-anchor="middle" class="excalidraw-text" font-size="36" fill="#1e1e1e">cruz(A, B) = 0</text>
+</svg>
