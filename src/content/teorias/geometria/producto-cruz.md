@@ -4,9 +4,7 @@ titulo: "Producto Cruz"
 fechaEscrito: 2026-11-20
 fechaUltimaActualizacion: 2026-11-27
 complejidad: \mathcal{O}(1)
-prerequisitos: 
-    - urlTema: ./representacion-punto-vetor-2d-md 
-      nombreTema: Representacion de puntos y vectores en 2D
+prerequisitos: [geometria/representacion-punto-vector-2d]
 problemas: 
     - nombrePlataforma: CSES
       nombreProblema: Point Location Test
