@@ -84,6 +84,7 @@ export const rutas : rutasType = [
     categoria: 'geometria',
     contenido: [
         {nombreContenido: "Representación de puntos y vectores de 2d", slugContenido: "representacion-punto-vector-2d"},
+        {nombreContenido: "Producto Cruz", slugContenido: "producto-cruz"},
         {nombreContenido: "Convex Hull", slugContenido: "convex-hull"},
     ]
 },
